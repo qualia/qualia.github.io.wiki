@@ -5,4 +5,4 @@
 * Waterproofing?
 * If prototype works, implant ankle implants DIY-style.
 * Ankle version would just need a different strap:
-![](http://resources0.news.com.au/images/2010/02/07/1225827/619436-electronic-ankle-bracelet.jpg)
+* ![](http://resources0.news.com.au/images/2010/02/07/1225827/619436-electronic-ankle-bracelet.jpg)
