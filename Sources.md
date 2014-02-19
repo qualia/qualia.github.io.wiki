@@ -3,3 +3,5 @@
 * Geiger Counter
 * WiFi Signal Strength
 * Weather (Temperature, Precipitation, etc.)
+
+Geiger Counter and ELF EMF Detector could be made into gun-shaped objects that fit into regular holsters that can be worn at all times. The trigger could be a switch, and pushing it all the way in could lock it on (or toggle it off). Like one of those retractable dog leash thingies.
