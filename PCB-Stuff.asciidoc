@@ -1,0 +1,5 @@
+* Use USB for charging only, don't include any silly serial port stuff, it's superfluous
+* (?) Bridge the two speaker outputs (how does this affect resistance, et al.?)
+* Port for coil
+* Battery charger, along with LED to signal if fully charged (LED is okay because it will never drain battery)
+* Port for battery
