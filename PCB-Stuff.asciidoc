@@ -3,3 +3,4 @@
 * Port for coil
 * Battery charger, along with LED to signal if fully charged (LED is okay because it will never drain battery)
 * Port for battery
+* Tiny click push button to enable/disable power to RN-52
