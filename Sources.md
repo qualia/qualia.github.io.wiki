@@ -18,3 +18,5 @@ I like how this one folds ![](http://www.purelivinguvc.com/Output/Product_16/Col
 ![](http://www.purelivinguvc.com/Output/Product_1/Color_Black/banner.jpg)
 
 The wands (or whatever they end up being called) can use Bluetooth (Low Energy?) to send data to a smartphone, where processing can be done to create the "audio" signal.
+
+The smartphone's LCD can also be used to show the data live (maybe with a short "backlog", too, like a graph or something....? Like Audacity...), and the smartphone can be used to pick between wands.
