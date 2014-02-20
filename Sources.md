@@ -17,4 +17,4 @@ These ultraviolet wands are also really nice:
 I like how this one folds ![](http://www.purelivinguvc.com/Output/Product_16/Color_Black/item.jpg)
 ![](http://www.purelivinguvc.com/Output/Product_1/Color_Black/banner.jpg)
 
-The wands (or whatever they end being) can use Bluetooth (Low Energy?) to send data to a smartphone, where processing can be done to create the "audio" signal.
+The wands (or whatever they end up being called) can use Bluetooth (Low Energy?) to send data to a smartphone, where processing can be done to create the "audio" signal.
