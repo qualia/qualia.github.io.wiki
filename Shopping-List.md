@@ -1,4 +1,4 @@
-* RN-52 bluetooth audio
+* RN-52 bluetooth audio ($24.95)
 * Battery (removable)
 * Custom printed circuit board (Drew)
 * Coil
