@@ -22,3 +22,5 @@ The wands (or whatever they end up being called) can use Bluetooth (Low Energy?)
 The smartphone's LCD can also be used to show the data live (maybe with a short "backlog", too, like the FieldTrip Buffer Viewer (or Audacity, or tons of other things))
 
 Also, the smartphone can be used to pick between wands.
+
+I'd like to be able to feel how much traffic is going on in wifi-world. Also, a way of choosing to just monitor a single network, or all networks except for a single network, would be nice. Dedicated device probably required, though, because the world is sad.
