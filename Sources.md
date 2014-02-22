@@ -4,6 +4,7 @@
 * WiFi Signal Strength
 * Weather (Temperature, Precipitation, etc.)
 * Rangefinder (perhaps mounted on the shoulder or in a hat or something, or in back of shoe?)
+* Solar flare activity
 
 We're gonna have utility belts, woo!
 
