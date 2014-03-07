@@ -1,10 +1,11 @@
 * "[Extremely Low Frequency](https://en.wikipedia.org/wiki/Extremely_low_frequency)" Electromagnetic Fields
-* Compass Direction (clip-on to belt?)
-* Geiger Counter
-* WiFi Signal Strength
-* Weather (Temperature, Precipitation, etc.)
+* Compass direction (clip-on to belt?)
+* Geiger counter
+* WiFi signal strength
+* Weather (Temperature, Precipitation, etc.) (also, *future* weather?)
 * Rangefinder (perhaps mounted on the shoulder or in a hat or something, or in back of shoe?)
 * Solar flare activity
+* Aggregate local traffic
 
 We're gonna have utility belts, woo!
 
