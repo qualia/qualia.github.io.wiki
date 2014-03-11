@@ -7,6 +7,7 @@
 * Solar flare activity
 * Aggregate local traffic
 * "Mood of the nation"
+* Bitcoin price (or traditional stocks?)
 
 We're gonna have utility belts, woo!
 
