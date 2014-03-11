@@ -6,6 +6,7 @@
 * Rangefinder (perhaps mounted on the shoulder or in a hat or something, or in back of shoe?)
 * Solar flare activity
 * Aggregate local traffic
+* "Mood of the nation"
 
 We're gonna have utility belts, woo!
 
