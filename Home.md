@@ -6,4 +6,6 @@
 * If prototype works, implant ankle implants DIY-style.
 * Ankle version would just need a different strap:
 <br>![](http://resources0.news.com.au/images/2010/02/07/1225827/619436-electronic-ankle-bracelet.jpg)
-* Could also make one like this: ![](http://2.bp.blogspot.com/_nZV5oDm4-QY/SwFiOP3WRQI/AAAAAAAABp0/LwAKHGiik78/s400/Single-Finger+glove.jpg)
+* Could also make one like this:
+<br>![](http://2.bp.blogspot.com/_nZV5oDm4-QY/SwFiOP3WRQI/AAAAAAAABp0/LwAKHGiik78/s400/Single-Finger+glove.jpg)
+<br>![](http://www.yankodesign.com/images/design_news/2009/09/10/tenblind5.jpg)
