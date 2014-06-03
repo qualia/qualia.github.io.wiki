@@ -29,3 +29,5 @@ The smartphone's LCD can also be used to show the data live (maybe with a short 
 Also, the smartphone can be used to pick between wands.
 
 I'd like to be able to feel how much traffic is going on in wifi-world. Also, a way of choosing to just monitor a single network, or all networks except for a single network, would be nice. Dedicated device probably required, though... right? Another tiny fold up one would work.
+
+We could fit hardware into these sorts of things: http://www.amazon.com/dp/B001L0I22Q
