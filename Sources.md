@@ -8,6 +8,7 @@
 * Aggregate local traffic
 * "Mood of the nation"
 * Bitcoin price (or traditional stocks?)
+* Software Defined Radio!
 
 We're gonna have utility belts, woo!
 
