@@ -6,7 +6,7 @@
 * Rangefinder (perhaps mounted on the shoulder or in a hat or something, or in back of shoe?)
 * Solar flare activity
 * Aggregate local traffic
-* "Mood of the nation"
+* "Mood of the nation" ( http://www.themoodtool.com does both Twitter and HN )
 * Bitcoin price (or traditional stocks?)
 * Software Defined Radio!
 
