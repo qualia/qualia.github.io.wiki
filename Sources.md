@@ -34,3 +34,6 @@ We could fit hardware into these sorts of things: http://www.amazon.com/dp/B001L
 
 For things that don't need to be held (SDR, WiFi, Internet stuff), we can use an Android phone (with a custom case if needed) and have it inside an armband, like so:
 ![](http://ecx.images-amazon.com/images/I/41ENdN-1gxL._SX425_.jpg)
+
+
+Can conductive tattoo be put from fingertip to wrist, allowing "elektrosluch" powers to be on without looking like a weirdo with a wand?
