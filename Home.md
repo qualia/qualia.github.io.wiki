@@ -10,4 +10,4 @@
 <br>![](http://2.bp.blogspot.com/_nZV5oDm4-QY/SwFiOP3WRQI/AAAAAAAABp0/LwAKHGiik78/s400/Single-Finger+glove.jpg)
 <br>![](http://www.yankodesign.com/images/design_news/2009/09/10/tenblind5.jpg)
 * Use VEST, store power in it
-* Use frequency-shifting ringtones or error noises for audio, instead of raw sine waves. It can sound very musical: https://www.youtube.com/watch?v=mKkLjJHwRec or https://www.youtube.com/watch?v=5rTivKKh-2c
+* Use frequency-shifting ringtones or error noises for audio, instead of raw sine waves. It can sound very musical: http://www.albinoblacksheep.com/flash/noises or https://www.youtube.com/watch?v=mKkLjJHwRec or https://www.youtube.com/watch?v=5rTivKKh-2c
